@@ -1,0 +1,17 @@
+{
+  "name": "mc-stress-tester",
+  "version": "1.0.0",
+  "description": "Minecraft Server Load Tester — Discord controlled",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "mineflayer": "^4.23.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
